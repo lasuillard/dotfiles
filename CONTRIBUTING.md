@@ -59,7 +59,7 @@ Run `nix develop` to start the development environment, then run `just install` 
 
 There is also a configuration file ([devcontainer.json](./.devcontainer.example/devcontainer.json)) for it, with Nix and Docker (DinD) installed.
 
-## ⌨️ Adding, modifying, and deleting programs
+## Adding, modifying, and deleting programs
 
 Changing installed programs is straightforward. You need to update the following files:
 
