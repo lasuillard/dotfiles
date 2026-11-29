@@ -1,15 +1,15 @@
-# 👥 Development guide
+# Development guide
 
 This project is for personal use and is not open for public contributions. This document describes how to develop and maintain it.
 
-## 🛠️ Tech stack
+## Tech stack
 
 This project uses the following tech stack:
 
 - [Bash](https://www.gnu.org/software/bash/)
 - [Nix](https://nixos.org/)
 
-## 📂 Key directory structure
+## Key directory structure
 
 - `lib/`:
   - `home-manager/`
@@ -40,11 +40,11 @@ Quick comparison of Nix packages, programs, and services:
 | **Programs** | User-level configurations for specific programs (e.g. Git, Tailscale)               |
 | **Services** | System-level services that run in the background (e.g. SSH agent, Tailscale daemon) |
 
-## 🔧 Set up development environment
+## Set up development environment
 
 For development, you need to have the following tools installed:
 
-### ❄️ Tools managed via Nix Flakes
+### Tools managed via Nix Flakes
 
 This repository uses [Nix Flakes](https://nix.dev/concepts/flakes.html) to manage tools. The following tools are installed automatically (you need `nix` installed, of course):
 
@@ -75,10 +75,10 @@ However, describing advanced usage with Nix here is beyond the scope of this doc
 - [Flake](https://nix.dev/concepts/flakes.html)
 - [Home Manager](https://nix-community.github.io/home-manager/)
 
-## ✅ Verifying changes
+## Verifying changes
 
 Before pushing code, verify your changes follow the project's coding standards. You can run `just ci` to run all necessary linters and formatters. Resource-heavy tests (including builds) run in the CI environment.
 
-## 🚀 Publishing changes
+## Publishing changes
 
 Dotfiles does not require you to publish changes anywhere other than GitHub. Once code is pushed to the `main` branch, you can run `dotfiles update` to update your dotfiles.
