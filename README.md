@@ -6,6 +6,14 @@ This repository contains personal dotfiles for various tools and applications. T
 
 ## Installing dotfiles
 
+> [!IMPORTANT]
+> Codex CLI installed by numtide/llm-agents takes a while to install, which could lead to resource exhaustion during the installation process. It is recommended to add extra substituter to use [pre-built binary cache](https://github.com/numtide/llm-agents.nix#binary-cache):
+>
+> ```nix
+> extra-substituters = https://cache.numtide.com
+> extra-trusted-public-keys = niks3.numtide.com-1:DTx8wZduET09hRmMtKdQDxNNthLQETkc/yaX7M4qK0g=
+> ```
+
 You can install Nix (if it is not already installed) and set up dotfiles by running the [install.sh](./scripts/install.sh) script (or [install](./install), which is a symlink to `install.sh`).
 
 ### Dev Container (Visual Studio Code)
